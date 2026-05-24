@@ -29,6 +29,10 @@ a_shares:
     name: "恒科etf"
   - code: "603128"
     name: "华贸物流"
+  - code: "605303"
+    name: "园林股份"
+  - code: "002965"
+    name: "祥鑫科技"
 
 # 美股代码 (yfinance 格式: ticker)
 us_stocks:
